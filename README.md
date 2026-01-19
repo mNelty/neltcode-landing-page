@@ -1,30 +1,15 @@
-# NeltCode landing page
+# ​🌐 NeltCode Website
+​The official landing page for NeltCode—the privacy-centric, TUI-based Git & AI Agent platform. Built with a focus on speed, aesthetics, and the developer experience.
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+**​⚠️ Project Status: Under Development > NeltCode and this website are currently in active development. Features and documentation are subject to change.**
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/mnelts-projects/v0-nelt-code-landing-page)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/fHvudWAlXkW)
+## What is NeltCode?
+​NeltCode is a reimagining of the Git workflow. It bridges the gap between local terminal efficiency and cloud-hosted collaboration, without compromising on data sovereignty.
+- ​Privacy-First: Designed for those who treat their source code as their most valuable asset.
+- ​TUI-Based: A high-performance Terminal User Interface that keeps you in the flow.
+- ​Hybrid Hosting: Choose between secure Self-Hosted instances or our managed Cloud-Hosted platform. (roadmap)
+- ​AI-Native: Integrated AI agents that assist with code reviews and DevOps tasks locally. (roadmap)
+- ​Integrated CI/CD: Built-in DevOps features that run where your code lives.
 
-## Overview
-
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
-
-## Deployment
-
-Your project is live at:
-
-**[https://vercel.com/mnelts-projects/v0-nelt-code-landing-page](https://vercel.com/mnelts-projects/v0-nelt-code-landing-page)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/fHvudWAlXkW](https://v0.app/chat/fHvudWAlXkW)**
-
-## How It Works
-
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## License
+This project is under MIT license. See [LICENSE](github.com/mNelty/neltcode-landing-page/LICENSE) for details
