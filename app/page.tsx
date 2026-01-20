@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button"
 import { Shield, Lock, Eye, Code2, Terminal, Server, GitBranch, Zap } from 'lucide-react'
 import { SpotlightButton } from '@/components/spotlight-button'
 import { SpotlightCard } from '@/components/spotlight-card'
+import Link from 'next/link'
 
 export default function NeltCodeLanding() {
   return (
@@ -10,20 +11,20 @@ export default function NeltCodeLanding() {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/80 backdrop-blur-sm">
         <div className="container mx-auto flex items-center justify-between px-4 py-4 md:px-6">
-          <div className="flex items-center gap-3">
+          <Link href="/" className="flex items-center gap-3">
             <Terminal className="h-6 w-6 text-primary" />
             <span className="text-xl font-bold">NeltCode</span>
             <span className="rounded-md border border-primary/30 bg-primary/10 px-2 py-0.5 text-xs font-medium text-primary">
               In Development
             </span>
-          </div>
+          </Link>
           <div className="flex items-center gap-6">
             <a href="#features" className="hidden text-sm text-muted-foreground transition-colors hover:text-foreground md:inline-block">
               Features
             </a>
-            <a href="#architecture" className="hidden text-sm text-muted-foreground transition-colors hover:text-foreground md:inline-block">
-              Architecture
-            </a>
+            <Link href="/pricing" className="hidden text-sm text-muted-foreground transition-colors hover:text-foreground md:inline-block">
+              Pricing
+            </Link>
             <a href="#docs" className="hidden text-sm text-muted-foreground transition-colors hover:text-foreground md:inline-block">
               Docs
             </a>
