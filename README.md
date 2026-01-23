@@ -12,4 +12,4 @@
 - ​Integrated CI/CD: Built-in DevOps features that run where your code lives.
 
 ## License
-This project is under MIT license. See [LICENSE](https://github.com/mNelty/neltcode-tui/LICENSE) for details
+This website is under MIT license. See [LICENSE](https://github.com/mNelty/neltcode-landing-page/LICENSE) for details
