@@ -58,9 +58,11 @@ export default function NeltCodeLanding() {
               <Terminal className="mr-2 h-5 w-5" />
               Start Coding Securely
             </SpotlightButton>
-            <SpotlightButton size="lg" variant="outline" className="border-border bg-transparent text-foreground transition-all hover:bg-secondary">
-              <GitBranch className="mr-2 h-5 w-5" />
-              View on GitHub
+            <SpotlightButton asChild size="lg" variant="outline" className="border-border bg-transparent text-foreground transition-all hover:bg-secondary">
+              <a href="https://github.com/mNelty/neltcode-tui" target="_blank" rel="noopener noreferrer">
+                <GitBranch className="mr-2 h-5 w-5" />
+                View on GitHub
+              </a>
             </SpotlightButton>
           </div>
         </div>
@@ -522,7 +524,7 @@ export default function NeltCodeLanding() {
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="transition-colors hover:text-foreground">
+                  <a href="https://github.com/mNelty/neltcode-tui" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-foreground">
                     GitHub
                   </a>
                 </li>
